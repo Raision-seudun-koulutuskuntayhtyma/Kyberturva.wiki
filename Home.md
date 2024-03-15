@@ -3,7 +3,8 @@
 VMWaren NAT-verkossa on valmiina TCP/IP-verkon ydinpalvelut. Koulun koneissa verkko on seuraavanlainen:
 
 
-![VMWareNATVerkko3 drawio](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva/assets/24242044/2107c0e7-9f56-458c-b158-ce34b9592a11)
+
+![Cybersecurity-verkko drawio](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kyberturva/assets/24242044/9f1767ac-d7cd-4208-9657-d89dc202c5fa)
 
 
 ## DNS-palvelimet
