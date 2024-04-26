@@ -34,3 +34,23 @@ DNS-palvelu toimii, koska ping kertoo palvelimen IP-osoitteen `10.66.0.21`. Myö
 
 
 ## DNS-vikojen selvittäminen
+Komennolla `nslookup` saa yhteyden omissa asetuksissa määriteltyyn nimipalvelimeen. Seuraavassa esimerkissä kysytään Rasekon web-palvelimen tietoja:
+
+```
+C:\Users\mikavainio>nslookup
+Default Server:  DC1.starasoft.intra
+Address:  10.66.0.2
+
+> www.raseko.fi
+Server:  DC1.starasoft.intra
+Address:  10.66.0.2
+
+Non-authoritative answer:
+Name:    fi-rantala.seravo.com
+Addresses:  2a01:4f9:4b:2349::2
+          2a01:4f9:3a:14d9::2
+          135.181.132.118
+          135.181.140.230
+Aliases:  www.raseko.fi
+```
+Vastaus saatiin oman nimipalvelimen välimuistista (non-authoritative answer). Vastauksesta selviää, että palvelimen todellinen nimi on `fi-rantala.seravo.com` ja että sillä on 2 IPv6-osoittetta ja 2  IPv4 osoitetta.
